@@ -1,0 +1,13 @@
+{
+  "domain": "drukarka_hp",
+  "name": "Drukarka HP",
+  "codeowners": ["@casper255"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/casper255/ha-drukarka-hp",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/casper255/ha-drukarka-hp/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

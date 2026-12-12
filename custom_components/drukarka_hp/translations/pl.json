@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Drukarka HP",
+        "description": "Podaj adres IP drukarki. Przy dodawaniu drukarka musi być włączona.",
+        "data": { "host": "Adres IP" }
+      }
+    },
+    "error": {
+      "brak_polaczenia": "Drukarka nie odpowiada. Włącz ją i spróbuj ponownie.",
+      "nie_hp": "Pod tym adresem nie ma drukarki HP z interfejsem LEDM."
+    },
+    "abort": { "already_configured": "Ta drukarka jest już dodana." }
+  }
+}
